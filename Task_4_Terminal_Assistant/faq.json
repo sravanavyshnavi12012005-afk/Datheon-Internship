@@ -1,0 +1,29 @@
+{
+    "greetings": ["hello", "hi", "hey", "good morning", "good evening"],
+    "faqs": [
+        {
+            "keywords": ["name", "your name"],
+            "response": "I am your Python Terminal Assistant."
+        },
+        {
+            "keywords": ["help", "support"],
+            "response": "I can answer basic questions. Type help to see the available commands."
+        },
+        {
+            "keywords": ["python"],
+            "response": "Python is a popular programming language used for web development, automation, AI and more."
+        },
+        {
+            "keywords": ["internship"],
+            "response": "An internship provides practical experience and helps develop professional skills."
+        },
+        {
+            "keywords": ["thank", "thanks"],
+            "response": "You're welcome! Happy to help."
+        },
+        {
+            "keywords": ["how are you"],
+            "response": "I am doing great! How can I help you today?"
+        }
+    ]
+}
